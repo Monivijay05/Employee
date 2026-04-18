@@ -1,0 +1,13 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.dashboard-card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.08);
+}
+
+.card {
+    border-radius: 14px;
+}
